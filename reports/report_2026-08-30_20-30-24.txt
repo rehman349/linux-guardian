@@ -1,0 +1,49 @@
+======================================================================
+                     LINUX GUARDIAN SYSTEM REPORT
+======================================================================
+Generated Date:       2026-08-30 20:30:24
+Host Name:            abdul-rehman-VirtualBox
+
+----------------------------------------------------------------------
+1. SYSTEM INFORMATION
+----------------------------------------------------------------------
+Operating System:     Ubuntu 26.04 LTS
+Kernel Version:       7.0.0-30-generic
+System Uptime:        up 2 hours, 13 minutes
+
+----------------------------------------------------------------------
+2. RESOURCE USAGE
+----------------------------------------------------------------------
+Disk Usage (/):       Total: 30G | Used: 12G (43%) | Free: 17G
+Memory Usage:         Total: 3.3Gi | Used: 1.8Gi | Free: 220Mi | Available: 1.6Gi
+
+----------------------------------------------------------------------
+3. INTEGRITY & HEALTH SCORE
+----------------------------------------------------------------------
+Integrity Score:      95 / 100
+Health Status:        GOOD
+
+----------------------------------------------------------------------
+4. BACKUP CONFIGURATION & STATUS
+----------------------------------------------------------------------
+Automatic Backup:     DISABLED
+Protected Directory:  /home/abdul-rehman/linux-lab/linux_guardian/test_data
+Backup Location:      /home/abdul-rehman/linux-lab/linux_guardian/backups
+Backup Interval:      30 minute(s)
+Total Stored Backups: 12
+Last Backup Time:     2026-08-30 20:30:14
+
+----------------------------------------------------------------------
+5. RECENT ACTIVITY LOGS
+----------------------------------------------------------------------
+2026-08-30 20:30:02 - Viewed backups list (11 backups found)
+2026-08-30 20:30:02 - Linux Guardian exited normally.
+2026-08-30 20:30:08 - Linux Guardian exited normally.
+2026-08-30 20:30:08 - File restored from 'backup_2026-08-30_20-29-56' to '/home/abdul-rehman/linux-lab/linux_guardian/test_restore_validation'
+2026-08-30 20:30:08 - Linux Guardian exited normally.
+2026-08-30 20:30:09 - Automatic backup enabled (Interval: 30m, Target: /home/abdul-rehman/linux-lab/linux_guardian/test_data)
+2026-08-30 20:30:09 - Linux Guardian exited normally.
+2026-08-30 20:30:14 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-30_20-30-14'
+2026-08-30 20:30:19 - Automatic backup disabled
+2026-08-30 20:30:19 - Linux Guardian exited normally.
+======================================================================

@@ -1,0 +1,3 @@
+Linux Operating Systems Lab Project Notes
+Topic: Process Management, Memory Management, File Systems
+Student: BS Computer Science

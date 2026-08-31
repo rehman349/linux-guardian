@@ -1,0 +1,49 @@
+======================================================================
+                     LINUX GUARDIAN SYSTEM REPORT
+======================================================================
+Generated Date:       2026-08-30 20:38:30
+Host Name:            abdul-rehman-VirtualBox
+
+----------------------------------------------------------------------
+1. SYSTEM INFORMATION
+----------------------------------------------------------------------
+Operating System:     Ubuntu 26.04 LTS
+Kernel Version:       7.0.0-30-generic
+System Uptime:        up 2 hours, 21 minutes
+
+----------------------------------------------------------------------
+2. RESOURCE USAGE
+----------------------------------------------------------------------
+Disk Usage (/):       Total: 30G | Used: 12G (43%) | Free: 17G
+Memory Usage:         Total: 3.3Gi | Used: 941Mi | Free: 1.0Gi | Available: 2.4Gi
+
+----------------------------------------------------------------------
+3. INTEGRITY & HEALTH SCORE
+----------------------------------------------------------------------
+Integrity Score:      95 / 100
+Health Status:        GOOD
+
+----------------------------------------------------------------------
+4. BACKUP CONFIGURATION & STATUS
+----------------------------------------------------------------------
+Automatic Backup:     DISABLED
+Protected Directory:  /home/abdul-rehman/linux-lab/linux_guardian/test_data
+Backup Location:      /home/abdul-rehman/linux-lab/linux_guardian/backups
+Backup Interval:      30 minute(s)
+Total Stored Backups: 18
+Last Backup Time:     Never
+
+----------------------------------------------------------------------
+5. RECENT ACTIVITY LOGS
+----------------------------------------------------------------------
+2026-08-30 20:36:03 - Generated system report 'report_2026-08-30_20-36-03.txt'
+2026-08-30 20:36:03 - Linux Guardian exited normally.
+2026-08-30 20:37:11 - System health checked (Disk: 43%, Mem: 27%)
+2026-08-30 20:37:11 - Linux Guardian exited normally.
+2026-08-30 20:37:12 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:37:12 - Linux Guardian exited normally.
+2026-08-30 20:37:19 - System health checked (Disk: 43%, Mem: 27%)
+2026-08-30 20:37:19 - Linux Guardian exited normally.
+2026-08-30 20:37:19 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:37:19 - Linux Guardian exited normally.
+======================================================================

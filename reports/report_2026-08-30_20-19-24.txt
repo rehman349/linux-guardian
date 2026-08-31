@@ -1,0 +1,49 @@
+======================================================================
+                     LINUX GUARDIAN SYSTEM REPORT
+======================================================================
+Generated Date:       2026-08-30 20:19:24
+Host Name:            abdul-rehman-VirtualBox
+
+----------------------------------------------------------------------
+1. SYSTEM INFORMATION
+----------------------------------------------------------------------
+Operating System:     Ubuntu 26.04 LTS
+Kernel Version:       7.0.0-30-generic
+System Uptime:        up 2 hours, 2 minutes
+
+----------------------------------------------------------------------
+2. RESOURCE USAGE
+----------------------------------------------------------------------
+Disk Usage (/):       Total: 30G | Used: 12G (42%) | Free: 17G
+Memory Usage:         Total: 3.3Gi | Used: 1.8Gi | Free: 225Mi | Available: 1.5Gi
+
+----------------------------------------------------------------------
+3. INTEGRITY & HEALTH SCORE
+----------------------------------------------------------------------
+Integrity Score:      95 / 100
+Health Status:        GOOD
+
+----------------------------------------------------------------------
+4. BACKUP CONFIGURATION & STATUS
+----------------------------------------------------------------------
+Automatic Backup:     DISABLED
+Protected Directory:  /home/abdul-rehman/linux-lab/linux_guardian/test_data
+Backup Location:      /home/abdul-rehman/linux-lab/linux_guardian/backups
+Backup Interval:      30 minute(s)
+Total Stored Backups: 8
+Last Backup Time:     2026-08-30 20:17:36
+
+----------------------------------------------------------------------
+5. RECENT ACTIVITY LOGS
+----------------------------------------------------------------------
+2026-08-30 20:17:54 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Files: 5, Dirs: 1)
+2026-08-30 20:17:54 - Linux Guardian exited normally.
+2026-08-30 20:17:55 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Low: 1, Medium: 3, High: 1)
+2026-08-30 20:17:55 - Linux Guardian exited normally.
+2026-08-30 20:18:14 - File restored from 'backup_2026-08-30_19-22-20' to '/home/abdul-rehman/linux-lab/linux_guardian/restored_test_dir'
+2026-08-30 20:18:14 - Linux Guardian exited normally.
+2026-08-30 20:19:24 - System health checked (Disk: 42%, Mem: 53%)
+2026-08-30 20:19:24 - Linux Guardian exited normally.
+2026-08-30 20:19:24 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:19:24 - Linux Guardian exited normally.
+======================================================================

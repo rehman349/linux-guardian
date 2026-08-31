@@ -1,0 +1,422 @@
+2026-08-30 19:20:29 - Linux Guardian initialized.
+2026-08-30 19:20:29 - System health checked (Disk: 42%, Mem: 59%)
+2026-08-30 19:20:29 - Linux Guardian exited normally.
+2026-08-30 19:20:32 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Files: 5, Dirs: 1)
+2026-08-30 19:20:32 - Linux Guardian exited normally.
+2026-08-30 19:20:37 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Low: 1, Medium: 3, High: 1)
+2026-08-30 19:20:37 - Linux Guardian exited normally.
+2026-08-30 19:20:40 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 19:20:40 - Linux Guardian exited normally.
+2026-08-30 19:20:43 - Manual backup created for 'test_data' in 'backup_2026-08-30_19-20-43'
+2026-08-30 19:20:43 - Viewed backups list (1 backups found)
+2026-08-30 19:20:43 - Linux Guardian exited normally.
+2026-08-30 19:22:20 - Manual backup created for 'test_data' in 'backup_2026-08-30_19-22-20'
+2026-08-30 19:22:20 - Viewed backups list (2 backups found)
+2026-08-30 19:22:20 - Linux Guardian exited normally.
+2026-08-30 19:22:23 - Deleted backup 'backup_2026-08-30_19-20-43'
+2026-08-30 19:22:23 - Viewed backups list (1 backups found)
+2026-08-30 19:22:23 - Linux Guardian exited normally.
+2026-08-30 19:22:26 - Automatic backup enabled (Interval: 30m, Target: /home/abdul-rehman/linux-lab/linux_guardian/test_data)
+2026-08-30 19:22:27 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-30_19-22-27'
+2026-08-30 19:22:27 - Automatic backup disabled
+2026-08-30 19:22:27 - Linux Guardian exited normally.
+2026-08-30 19:22:31 - File restored from 'backup_2026-08-30_19-22-20' to 'restored_files'
+2026-08-30 19:22:31 - Linux Guardian exited normally.
+2026-08-30 19:22:38 - Linux Guardian exited normally.
+2026-08-30 19:22:41 - Generated system report 'report_2026-08-30_19-22-41.txt'
+2026-08-30 19:22:41 - Linux Guardian exited normally.
+2026-08-30 19:22:45 - Backup interval changed to 45 minutes
+2026-08-30 19:22:45 - Linux Guardian exited normally.
+2026-08-30 19:45:57 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-30_19-45-57'
+2026-08-30 19:47:52 - System health checked (Disk: 42%, Mem: 53%)
+2026-08-30 19:47:52 - Linux Guardian exited normally.
+2026-08-30 19:48:19 - System health checked (Disk: 42%, Mem: 53%)
+2026-08-30 19:48:19 - Linux Guardian exited normally.
+2026-08-30 19:48:23 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Files: 5, Dirs: 1)
+2026-08-30 19:48:24 - File analysis failed - Directory '/nonexistent_dir_123' not found
+2026-08-30 19:48:24 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian' (Files: 1, Dirs: 6)
+2026-08-30 19:48:24 - Linux Guardian exited normally.
+2026-08-30 19:48:28 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Low: 1, Medium: 3, High: 1)
+2026-08-30 19:48:28 - Risk scan failed - Directory '/nonexistent_xyz' not found
+2026-08-30 19:48:28 - Linux Guardian exited normally.
+2026-08-30 19:48:31 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 19:48:31 - Linux Guardian exited normally.
+2026-08-30 19:48:35 - Manual backup created for 'test_data' in 'backup_2026-08-30_19-48-35'
+2026-08-30 19:48:36 - Viewed backups list (4 backups found)
+2026-08-30 19:48:37 - Linux Guardian exited normally.
+2026-08-30 19:48:41 - Deleted backup 'backup_2026-08-30_19-48-35'
+2026-08-30 19:48:43 - Viewed backups list (3 backups found)
+2026-08-30 19:48:44 - Linux Guardian exited normally.
+2026-08-30 19:48:49 - Automatic backup enabled (Interval: 45m, Target: /home/abdul-rehman/linux-lab/linux_guardian/test_data)
+2026-08-30 19:48:49 - Viewed backups list (3 backups found)
+2026-08-30 19:48:51 - Viewed backups list (3 backups found)
+2026-08-30 19:48:52 - Viewed backups list (3 backups found)
+2026-08-30 19:48:53 - Viewed backups list (3 backups found)
+2026-08-30 19:48:55 - Viewed backups list (3 backups found)
+2026-08-30 19:49:16 - Automatic backup enabled (Interval: 45m, Target: /home/abdul-rehman/linux-lab/linux_guardian/test_data)
+2026-08-30 19:49:16 - Backup interval changed to 15 minutes
+2026-08-30 19:49:16 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-30_19-49-16'
+2026-08-30 19:49:16 - Viewed backups list (4 backups found)
+2026-08-30 19:49:17 - Automatic backup disabled
+2026-08-30 19:49:17 - Linux Guardian exited normally.
+2026-08-30 19:49:36 - File restored from 'backup_auto_2026-08-30_19-49-16' to '/home/abdul-rehman/linux-lab/linux_guardian/recovery_test'
+2026-08-30 19:49:36 - Linux Guardian exited normally.
+2026-08-30 19:53:03 - Linux Guardian exited normally.
+2026-08-30 19:53:07 - Generated system report 'report_2026-08-30_19-53-07.txt'
+2026-08-30 19:53:07 - Linux Guardian exited normally.
+2026-08-30 19:53:12 - Backup interval changed to 30 minutes
+2026-08-30 19:53:12 - Settings reset to default
+2026-08-30 19:53:12 - Linux Guardian exited normally.
+2026-08-30 19:53:21 - Linux Guardian exited normally.
+2026-08-30 19:53:30 - System health checked (Disk: 42%, Mem: 53%)
+2026-08-30 19:53:31 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Files: 5, Dirs: 1)
+2026-08-30 19:53:31 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Low: 1, Medium: 3, High: 1)
+2026-08-30 19:53:31 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 19:53:31 - Manual backup created for 'test_data' in 'backup_2026-08-30_19-53-31'
+2026-08-30 19:53:32 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-30_19-53-32'
+2026-08-30 19:53:32 - Viewed backups list (6 backups found)
+2026-08-30 19:53:33 - System health checked (Disk: 42%, Mem: 53%)
+2026-08-30 19:53:35 - Generated system report 'report_2026-08-30_19-53-35.txt'
+2026-08-30 19:53:35 - Linux Guardian exited normally.
+2026-08-30 19:57:35 - System health checked (Disk: 42%, Mem: 27%)
+2026-08-30 19:58:00 - File analysis failed - Directory 'linux-lab' not found
+2026-08-30 19:58:23 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Low: 1, Medium: 3, High: 1)
+2026-08-30 19:58:59 - Automatic backup enabled (Interval: 30m, Target: /home/abdul-rehman/linux-lab/linux_guardian/test_data)
+2026-08-30 19:59:08 - Viewed backups list (6 backups found)
+2026-08-30 19:59:51 - Generated system report 'report_2026-08-30_19-59-51.txt'
+2026-08-30 20:00:01 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-30_20-00-01'
+2026-08-30 20:00:14 - Automatic backup disabled
+2026-08-30 20:00:16 - Settings reset to default
+2026-08-30 20:00:25 - Linux Guardian exited normally.
+2026-08-30 20:08:17 - System health checked (Disk: 42%, Mem: 57%)
+2026-08-30 20:08:17 - Linux Guardian exited normally.
+2026-08-30 20:08:38 - System health checked (Disk: 42%, Mem: 56%)
+2026-08-30 20:08:38 - Linux Guardian exited normally.
+2026-08-30 20:09:37 - System health checked (Disk: 42%, Mem: 55%)
+2026-08-30 20:09:37 - Linux Guardian exited normally.
+2026-08-30 20:09:51 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Low: 1, Medium: 3, High: 1)
+2026-08-30 20:09:51 - Linux Guardian exited normally.
+2026-08-30 20:17:36 - System health checked (Disk: 42%, Mem: 54%)
+2026-08-30 20:17:36 - Linux Guardian exited normally.
+2026-08-30 20:17:36 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-30_20-17-36'
+2026-08-30 20:17:37 - Generated system report 'report_2026-08-30_20-17-37.txt'
+2026-08-30 20:17:37 - Linux Guardian exited normally.
+2026-08-30 20:17:44 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Files: 5, Dirs: 1)
+2026-08-30 20:17:44 - Linux Guardian exited normally.
+2026-08-30 20:17:44 - Viewed backups list (8 backups found)
+2026-08-30 20:17:44 - Linux Guardian exited normally.
+2026-08-30 20:17:54 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Files: 5, Dirs: 1)
+2026-08-30 20:17:54 - Linux Guardian exited normally.
+2026-08-30 20:17:55 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Low: 1, Medium: 3, High: 1)
+2026-08-30 20:17:55 - Linux Guardian exited normally.
+2026-08-30 20:18:14 - File restored from 'backup_2026-08-30_19-22-20' to '/home/abdul-rehman/linux-lab/linux_guardian/restored_test_dir'
+2026-08-30 20:18:14 - Linux Guardian exited normally.
+2026-08-30 20:19:24 - System health checked (Disk: 42%, Mem: 53%)
+2026-08-30 20:19:24 - Linux Guardian exited normally.
+2026-08-30 20:19:24 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:19:24 - Linux Guardian exited normally.
+2026-08-30 20:19:24 - Generated system report 'report_2026-08-30_20-19-24.txt'
+2026-08-30 20:19:24 - Linux Guardian exited normally.
+2026-08-30 20:21:25 - System health checked (Disk: 42%, Mem: 53%)
+2026-08-30 20:21:25 - System health checked (Disk: 42%, Mem: 53%)
+2026-08-30 20:21:25 - Linux Guardian exited normally.
+2026-08-30 20:21:25 - Linux Guardian exited normally.
+2026-08-30 20:21:26 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:21:26 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:21:26 - Linux Guardian exited normally.
+2026-08-30 20:21:26 - Linux Guardian exited normally.
+2026-08-30 20:21:26 - System health checked (Disk: 42%, Mem: 54%)
+2026-08-30 20:21:26 - Linux Guardian exited normally.
+2026-08-30 20:21:27 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:21:27 - Linux Guardian exited normally.
+2026-08-30 20:21:27 - Viewed backups list (8 backups found)
+2026-08-30 20:21:27 - Linux Guardian exited normally.
+2026-08-30 20:21:27 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_files' (Files: 5, Dirs: 0)
+2026-08-30 20:21:27 - Linux Guardian exited normally.
+2026-08-30 20:21:32 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_files' (Low: 1, Medium: 3, High: 1)
+2026-08-30 20:21:32 - Linux Guardian exited normally.
+2026-08-30 20:21:36 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:21:36 - Linux Guardian exited normally.
+2026-08-30 20:21:40 - System health checked (Disk: 42%, Mem: 54%)
+2026-08-30 20:21:40 - Linux Guardian exited normally.
+2026-08-30 20:23:26 - System health checked (Disk: 42%, Mem: 54%)
+2026-08-30 20:23:26 - System health checked (Disk: 42%, Mem: 54%)
+2026-08-30 20:23:26 - Linux Guardian exited normally.
+2026-08-30 20:23:26 - Linux Guardian exited normally.
+2026-08-30 20:23:26 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:23:26 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:23:26 - Linux Guardian exited normally.
+2026-08-30 20:23:26 - Linux Guardian exited normally.
+2026-08-30 20:23:26 - System health checked (Disk: 42%, Mem: 55%)
+2026-08-30 20:23:26 - Linux Guardian exited normally.
+2026-08-30 20:23:27 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:23:27 - Linux Guardian exited normally.
+2026-08-30 20:23:27 - Viewed backups list (8 backups found)
+2026-08-30 20:23:27 - Linux Guardian exited normally.
+2026-08-30 20:23:29 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_files' (Files: 5, Dirs: 0)
+2026-08-30 20:23:29 - Linux Guardian exited normally.
+2026-08-30 20:23:30 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_files' (Low: 1, Medium: 3, High: 1)
+2026-08-30 20:23:30 - Linux Guardian exited normally.
+2026-08-30 20:23:30 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:23:30 - Linux Guardian exited normally.
+2026-08-30 20:23:30 - System health checked (Disk: 42%, Mem: 54%)
+2026-08-30 20:23:30 - Linux Guardian exited normally.
+2026-08-30 20:23:31 - Viewed backups list (8 backups found)
+2026-08-30 20:23:31 - Linux Guardian exited normally.
+2026-08-30 20:24:02 - Manual backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_files' in 'backup_2026-08-30_20-24-02'
+2026-08-30 20:24:02 - Linux Guardian exited normally.
+2026-08-30 20:24:02 - System health checked (Disk: 42%, Mem: 54%)
+2026-08-30 20:24:02 - Linux Guardian exited normally.
+2026-08-30 20:24:03 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:24:03 - Linux Guardian exited normally.
+2026-08-30 20:24:39 - Viewed backups list (9 backups found)
+2026-08-30 20:24:39 - Linux Guardian exited normally.
+2026-08-30 20:24:46 - File restored from 'backup_auto_2026-08-30_20-17-36' to '/home/abdul-rehman/linux-lab/linux_guardian/test_restore_validation'
+2026-08-30 20:24:46 - Linux Guardian exited normally.
+2026-08-30 20:27:40 - Linux Guardian exited normally.
+2026-08-30 20:28:57 - Manual backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_files' in 'backup_2026-08-30_20-28-57'
+2026-08-30 20:28:57 - Linux Guardian exited normally.
+2026-08-30 20:28:57 - System health checked (Disk: 43%, Mem: 53%)
+2026-08-30 20:28:57 - Linux Guardian exited normally.
+2026-08-30 20:28:58 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:28:58 - Linux Guardian exited normally.
+2026-08-30 20:29:02 - Viewed backups list (10 backups found)
+2026-08-30 20:29:02 - Linux Guardian exited normally.
+2026-08-30 20:29:07 - Linux Guardian exited normally.
+2026-08-30 20:29:57 - System health checked (Disk: 43%, Mem: 53%)
+2026-08-30 20:29:57 - Linux Guardian exited normally.
+2026-08-30 20:29:57 - Manual backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_files' in 'backup_2026-08-30_20-29-56'
+2026-08-30 20:29:57 - Linux Guardian exited normally.
+2026-08-30 20:29:57 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:29:57 - Linux Guardian exited normally.
+2026-08-30 20:30:02 - Viewed backups list (11 backups found)
+2026-08-30 20:30:02 - Linux Guardian exited normally.
+2026-08-30 20:30:08 - Linux Guardian exited normally.
+2026-08-30 20:30:08 - File restored from 'backup_2026-08-30_20-29-56' to '/home/abdul-rehman/linux-lab/linux_guardian/test_restore_validation'
+2026-08-30 20:30:08 - Linux Guardian exited normally.
+2026-08-30 20:30:09 - Automatic backup enabled (Interval: 30m, Target: /home/abdul-rehman/linux-lab/linux_guardian/test_data)
+2026-08-30 20:30:09 - Linux Guardian exited normally.
+2026-08-30 20:30:14 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-30_20-30-14'
+2026-08-30 20:30:19 - Automatic backup disabled
+2026-08-30 20:30:19 - Linux Guardian exited normally.
+2026-08-30 20:30:24 - Generated system report 'report_2026-08-30_20-30-24.txt'
+2026-08-30 20:30:24 - Linux Guardian exited normally.
+2026-08-30 20:30:38 - System health checked (Disk: 43%, Mem: 52%)
+2026-08-30 20:30:38 - Linux Guardian exited normally.
+2026-08-30 20:30:50 - Backup directory changed to '/home/abdul-rehman/linux-lab/linux_guardian/backups'
+2026-08-30 20:30:51 - Linux Guardian exited normally.
+2026-08-30 20:30:51 - System health checked (Disk: 43%, Mem: 53%)
+2026-08-30 20:30:51 - Linux Guardian exited normally.
+2026-08-30 20:30:51 - Protected directory changed to '/home/abdul-rehman/linux-lab/linux_guardian/test_files'
+2026-08-30 20:30:51 - Linux Guardian exited normally.
+2026-08-30 20:30:51 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:30:51 - Linux Guardian exited normally.
+2026-08-30 20:30:51 - Backup interval changed to 45 minutes
+2026-08-30 20:30:51 - Linux Guardian exited normally.
+2026-08-30 20:30:52 - Automatic backup disabled
+2026-08-30 20:30:52 - Linux Guardian exited normally.
+2026-08-30 20:31:00 - Settings reset to default
+2026-08-30 20:31:00 - Linux Guardian exited normally.
+2026-08-30 20:31:50 - System health checked (Disk: 43%, Mem: 52%)
+2026-08-30 20:31:50 - Linux Guardian exited normally.
+2026-08-30 20:31:51 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:31:51 - Linux Guardian exited normally.
+2026-08-30 20:31:58 - Automatic backup enabled (Interval: 30m, Target: /home/abdul-rehman/linux-lab/linux_guardian/test_data)
+2026-08-30 20:31:58 - Linux Guardian exited normally.
+2026-08-30 20:32:02 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-30_20-32-02'
+2026-08-30 20:32:21 - System health checked (Disk: 43%, Mem: 53%)
+2026-08-30 20:32:21 - Linux Guardian exited normally.
+2026-08-30 20:32:21 - Backup directory changed to '/home/abdul-rehman/linux-lab/linux_guardian/backups'
+2026-08-30 20:32:21 - Linux Guardian exited normally.
+2026-08-30 20:32:22 - Protected directory changed to '/home/abdul-rehman/linux-lab/linux_guardian/test_files'
+2026-08-30 20:32:22 - Linux Guardian exited normally.
+2026-08-30 20:32:22 - Integrity score checked: 100/100 (GOOD)
+2026-08-30 20:32:22 - Linux Guardian exited normally.
+2026-08-30 20:32:22 - Backup interval changed to 1 minutes
+2026-08-30 20:32:22 - Linux Guardian exited normally.
+2026-08-30 20:32:22 - Automatic backup enabled (Interval: 1m, Target: /home/abdul-rehman/linux-lab/linux_guardian/test_files)
+2026-08-30 20:32:22 - Linux Guardian exited normally.
+2026-08-30 20:32:28 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_files' in 'backup_auto_2026-08-30_20-32-28'
+2026-08-30 20:32:48 - Automatic backup disabled
+2026-08-30 20:32:48 - Settings reset to default
+2026-08-30 20:32:52 - Automatic backup disabled
+2026-08-30 20:32:52 - Linux Guardian exited normally.
+2026-08-30 20:33:12 - System health checked (Disk: 43%, Mem: 54%)
+2026-08-30 20:33:12 - Linux Guardian exited normally.
+2026-08-30 20:33:12 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:33:12 - Linux Guardian exited normally.
+2026-08-30 20:33:12 - Linux Guardian exited normally.
+2026-08-30 20:34:38 - System health checked (Disk: 43%, Mem: 53%)
+2026-08-30 20:34:38 - Linux Guardian exited normally.
+2026-08-30 20:34:39 - System health checked (Disk: 43%, Mem: 53%)
+2026-08-30 20:34:39 - Linux Guardian exited normally.
+2026-08-30 20:34:39 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:34:39 - Linux Guardian exited normally.
+2026-08-30 20:34:39 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:34:39 - Linux Guardian exited normally.
+2026-08-30 20:34:40 - System health checked (Disk: 43%, Mem: 53%)
+2026-08-30 20:34:40 - Linux Guardian exited normally.
+2026-08-30 20:34:40 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:34:40 - Linux Guardian exited normally.
+2026-08-30 20:34:41 - Linux Guardian exited normally.
+2026-08-30 20:34:41 - Viewed backups list (14 backups found)
+2026-08-30 20:34:41 - Linux Guardian exited normally.
+2026-08-30 20:34:41 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_files' (Files: 5, Dirs: 0)
+2026-08-30 20:34:41 - Linux Guardian exited normally.
+2026-08-30 20:34:42 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_files' (Low: 1, Medium: 3, High: 1)
+2026-08-30 20:34:42 - Linux Guardian exited normally.
+2026-08-30 20:34:42 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:34:42 - Linux Guardian exited normally.
+2026-08-30 20:34:42 - Manual backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_files' in 'backup_2026-08-30_20-34-42'
+2026-08-30 20:34:42 - Linux Guardian exited normally.
+2026-08-30 20:34:48 - Viewed backups list (15 backups found)
+2026-08-30 20:34:48 - Linux Guardian exited normally.
+2026-08-30 20:35:04 - Manual backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_files' in 'backup_2026-08-30_20-35-04'
+2026-08-30 20:35:04 - Linux Guardian exited normally.
+2026-08-30 20:35:04 - System health checked (Disk: 43%, Mem: 53%)
+2026-08-30 20:35:04 - Linux Guardian exited normally.
+2026-08-30 20:35:05 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:35:05 - Linux Guardian exited normally.
+2026-08-30 20:35:17 - Viewed backups list (16 backups found)
+2026-08-30 20:35:17 - Linux Guardian exited normally.
+2026-08-30 20:35:20 - Linux Guardian exited normally.
+2026-08-30 20:35:20 - File restored from 'backup_2026-08-30_20-35-04' to '/home/abdul-rehman/linux-lab/linux_guardian/test_restore_validation'
+2026-08-30 20:35:20 - Linux Guardian exited normally.
+2026-08-30 20:35:35 - System health checked (Disk: 43%, Mem: 52%)
+2026-08-30 20:35:35 - Linux Guardian exited normally.
+2026-08-30 20:35:36 - System health checked (Disk: 43%, Mem: 52%)
+2026-08-30 20:35:36 - Linux Guardian exited normally.
+2026-08-30 20:35:36 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:35:36 - Linux Guardian exited normally.
+2026-08-30 20:35:36 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:35:36 - Linux Guardian exited normally.
+2026-08-30 20:35:37 - System health checked (Disk: 43%, Mem: 53%)
+2026-08-30 20:35:37 - Linux Guardian exited normally.
+2026-08-30 20:35:38 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:35:38 - Linux Guardian exited normally.
+2026-08-30 20:35:38 - Viewed backups list (16 backups found)
+2026-08-30 20:35:38 - Linux Guardian exited normally.
+2026-08-30 20:35:38 - Linux Guardian exited normally.
+2026-08-30 20:35:38 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_files' (Files: 5, Dirs: 0)
+2026-08-30 20:35:38 - Linux Guardian exited normally.
+2026-08-30 20:35:39 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_files' (Low: 1, Medium: 3, High: 1)
+2026-08-30 20:35:39 - Linux Guardian exited normally.
+2026-08-30 20:35:39 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:35:39 - Linux Guardian exited normally.
+2026-08-30 20:35:40 - Manual backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_files' in 'backup_2026-08-30_20-35-40'
+2026-08-30 20:35:40 - Linux Guardian exited normally.
+2026-08-30 20:35:41 - Viewed backups list (17 backups found)
+2026-08-30 20:35:42 - Linux Guardian exited normally.
+2026-08-30 20:35:44 - Linux Guardian exited normally.
+2026-08-30 20:35:45 - File restored from 'backup_2026-08-30_20-35-40' to '/home/abdul-rehman/linux-lab/linux_guardian/test_restore_validation'
+2026-08-30 20:35:45 - Linux Guardian exited normally.
+2026-08-30 20:35:45 - Backup directory changed to '/home/abdul-rehman/linux-lab/linux_guardian/backups'
+2026-08-30 20:35:45 - Linux Guardian exited normally.
+2026-08-30 20:35:45 - Protected directory changed to '/home/abdul-rehman/linux-lab/linux_guardian/test_files'
+2026-08-30 20:35:46 - Linux Guardian exited normally.
+2026-08-30 20:35:46 - Backup interval changed to 1 minutes
+2026-08-30 20:35:46 - Linux Guardian exited normally.
+2026-08-30 20:35:46 - Automatic backup enabled (Interval: 1m, Target: /home/abdul-rehman/linux-lab/linux_guardian/test_files)
+2026-08-30 20:35:46 - Linux Guardian exited normally.
+2026-08-30 20:35:49 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_files' in 'backup_auto_2026-08-30_20-35-49'
+2026-08-30 20:35:54 - Automatic backup disabled
+2026-08-30 20:35:54 - Settings reset to default
+2026-08-30 20:35:58 - Automatic backup disabled
+2026-08-30 20:35:58 - Linux Guardian exited normally.
+2026-08-30 20:36:03 - Generated system report 'report_2026-08-30_20-36-03.txt'
+2026-08-30 20:36:03 - Linux Guardian exited normally.
+2026-08-30 20:37:11 - System health checked (Disk: 43%, Mem: 27%)
+2026-08-30 20:37:11 - Linux Guardian exited normally.
+2026-08-30 20:37:12 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:37:12 - Linux Guardian exited normally.
+2026-08-30 20:37:19 - System health checked (Disk: 43%, Mem: 27%)
+2026-08-30 20:37:19 - Linux Guardian exited normally.
+2026-08-30 20:37:19 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:37:19 - Linux Guardian exited normally.
+2026-08-30 20:38:30 - Generated system report 'report_2026-08-30_20-38-30.txt'
+2026-08-30 20:38:31 - Linux Guardian exited normally.
+2026-08-30 20:38:33 - System health checked (Disk: 43%, Mem: 27%)
+2026-08-30 20:38:33 - Linux Guardian exited normally.
+2026-08-30 20:38:34 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:38:34 - Linux Guardian exited normally.
+2026-08-30 20:38:44 - System health checked (Disk: 43%, Mem: 27%)
+2026-08-30 20:38:44 - Linux Guardian exited normally.
+2026-08-30 20:38:44 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:38:44 - Linux Guardian exited normally.
+2026-08-30 20:38:46 - System health checked (Disk: 43%, Mem: 27%)
+2026-08-30 20:38:46 - Linux Guardian exited normally.
+2026-08-30 20:39:28 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Low: 1, Medium: 3, High: 1)
+2026-08-30 20:39:28 - Linux Guardian exited normally.
+2026-08-30 20:39:44 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 20:39:44 - Linux Guardian exited normally.
+2026-08-30 20:39:49 - Viewed backups list (18 backups found)
+2026-08-30 20:39:49 - Linux Guardian exited normally.
+2026-08-30 20:39:58 - Linux Guardian exited normally.
+2026-08-31 12:26:25 - System health checked (Disk: 43%, Mem: 54%)
+2026-08-31 12:26:25 - Linux Guardian exited normally.
+2026-08-31 12:26:25 - Integrity score checked: 95/100 (GOOD)
+2026-08-31 12:26:25 - Linux Guardian exited normally.
+2026-08-31 12:26:27 - File auto-saved: test_autosave.txt
+2026-08-31 12:26:29 - File auto-saved: test_autosave.txt
+2026-08-31 12:26:29 - File auto-saved: test_autosave.txt
+2026-08-31 12:26:29 - File saved: test_autosave.txt
+2026-08-31 12:26:46 - Created file: test_file_dialog1.txt
+2026-08-31 12:26:47 - System health checked (Disk: 43%, Mem: 54%)
+2026-08-31 12:26:47 - Linux Guardian exited normally.
+2026-08-31 12:26:47 - System health checked (Disk: 43%, Mem: 54%)
+2026-08-31 12:26:47 - Linux Guardian exited normally.
+2026-08-31 12:27:13 - Created file: test_file_dialog1.txt
+2026-08-31 12:27:13 - File auto-saved: test_file_dialog1.txt
+2026-08-31 12:27:14 - System health checked (Disk: 43%, Mem: 55%)
+2026-08-31 12:27:14 - System health checked (Disk: 43%, Mem: 55%)
+2026-08-31 12:27:14 - System health checked (Disk: 43%, Mem: 55%)
+2026-08-31 12:27:14 - System health checked (Disk: 43%, Mem: 55%)
+2026-08-31 12:27:14 - Linux Guardian exited normally.
+2026-08-31 12:27:14 - Linux Guardian exited normally.
+2026-08-31 12:27:14 - Linux Guardian exited normally.
+2026-08-31 12:27:14 - Linux Guardian exited normally.
+2026-08-31 12:27:14 - Integrity score checked: 95/100 (GOOD)
+2026-08-31 12:27:15 - Linux Guardian exited normally.
+2026-08-31 12:27:15 - Integrity score checked: 95/100 (GOOD)
+2026-08-31 12:27:15 - Integrity score checked: 95/100 (GOOD)
+2026-08-31 12:27:15 - Linux Guardian exited normally.
+2026-08-31 12:27:15 - Linux Guardian exited normally.
+2026-08-31 12:27:19 - System health checked (Disk: 43%, Mem: 55%)
+2026-08-31 12:27:19 - Linux Guardian exited normally.
+2026-08-31 12:27:20 - Integrity score checked: 95/100 (GOOD)
+2026-08-31 12:27:20 - Linux Guardian exited normally.
+2026-08-31 12:27:22 - File auto-saved: test_autosave.txt
+2026-08-31 12:27:23 - File auto-saved: test_autosave.txt
+2026-08-31 12:27:23 - File auto-saved: test_autosave.txt
+2026-08-31 12:27:23 - File saved: test_autosave.txt
+2026-08-31 12:29:23 - System health checked (Disk: 43%, Mem: 28%)
+2026-08-31 12:29:23 - Linux Guardian exited normally.
+2026-08-31 12:29:23 - Integrity score checked: 95/100 (GOOD)
+2026-08-31 12:29:23 - Linux Guardian exited normally.
+2026-08-31 12:29:35 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-31_12-29-35'
+2026-08-31 12:29:37 - System health checked (Disk: 43%, Mem: 29%)
+2026-08-31 12:29:37 - Linux Guardian exited normally.
+2026-08-31 12:29:37 - Integrity score checked: 95/100 (GOOD)
+2026-08-31 12:29:37 - Linux Guardian exited normally.
+2026-08-31 12:29:47 - System health checked (Disk: 43%, Mem: 29%)
+2026-08-31 12:29:47 - Linux Guardian exited normally.
+2026-08-31 12:29:47 - Integrity score checked: 95/100 (GOOD)
+2026-08-31 12:29:48 - Linux Guardian exited normally.
+2026-08-31 12:36:00 - System health checked (Disk: 43%, Mem: 28%)
+2026-08-31 12:36:00 - Linux Guardian exited normally.
+2026-08-31 12:36:01 - Integrity score checked: 95/100 (GOOD)
+2026-08-31 12:36:01 - Linux Guardian exited normally.
+2026-08-31 12:36:35 - System health checked (Disk: 43%, Mem: 29%)
+2026-08-31 12:36:35 - Linux Guardian exited normally.
+2026-08-31 12:38:14 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Files: 5, Dirs: 1)
+2026-08-31 12:38:14 - Linux Guardian exited normally.
+2026-08-31 12:38:29 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian' (Files: 2, Dirs: 7)
+2026-08-31 12:38:29 - Linux Guardian exited normally.
+2026-08-31 12:38:51 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Low: 1, Medium: 3, High: 1)
+2026-08-31 12:38:51 - Linux Guardian exited normally.
+2026-08-31 12:38:59 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian' (Low: 2, Medium: 0, High: 0)
+2026-08-31 12:38:59 - Linux Guardian exited normally.
+2026-08-31 12:39:03 - Integrity score checked: 95/100 (GOOD)
+2026-08-31 12:39:03 - Linux Guardian exited normally.
+2026-08-31 12:39:05 - Viewed backups list (19 backups found)
+2026-08-31 12:39:05 - Linux Guardian exited normally.

@@ -1,0 +1,49 @@
+======================================================================
+                     LINUX GUARDIAN SYSTEM REPORT
+======================================================================
+Generated Date:       2026-08-30 19:53:35
+Host Name:            abdul-rehman-VirtualBox
+
+----------------------------------------------------------------------
+1. SYSTEM INFORMATION
+----------------------------------------------------------------------
+Operating System:     Ubuntu 26.04 LTS
+Kernel Version:       7.0.0-30-generic
+System Uptime:        up 1 hour, 36 minutes
+
+----------------------------------------------------------------------
+2. RESOURCE USAGE
+----------------------------------------------------------------------
+Disk Usage (/):       Total: 30G | Used: 12G (42%) | Free: 17G
+Memory Usage:         Total: 3.3Gi | Used: 1.8Gi | Free: 187Mi | Available: 1.6Gi
+
+----------------------------------------------------------------------
+3. INTEGRITY & HEALTH SCORE
+----------------------------------------------------------------------
+Integrity Score:      95 / 100
+Health Status:        GOOD
+
+----------------------------------------------------------------------
+4. BACKUP CONFIGURATION & STATUS
+----------------------------------------------------------------------
+Automatic Backup:     DISABLED
+Protected Directory:  /home/abdul-rehman/linux-lab/linux_guardian/test_data
+Backup Location:      /home/abdul-rehman/linux-lab/linux_guardian/backups
+Backup Interval:      30 minute(s)
+Total Stored Backups: 6
+Last Backup Time:     2026-08-30 19:53:32
+
+----------------------------------------------------------------------
+5. RECENT ACTIVITY LOGS
+----------------------------------------------------------------------
+2026-08-30 19:53:12 - Linux Guardian exited normally.
+2026-08-30 19:53:21 - Linux Guardian exited normally.
+2026-08-30 19:53:30 - System health checked (Disk: 42%, Mem: 53%)
+2026-08-30 19:53:31 - File analysis performed on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Files: 5, Dirs: 1)
+2026-08-30 19:53:31 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Low: 1, Medium: 3, High: 1)
+2026-08-30 19:53:31 - Integrity score checked: 95/100 (GOOD)
+2026-08-30 19:53:31 - Manual backup created for 'test_data' in 'backup_2026-08-30_19-53-31'
+2026-08-30 19:53:32 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-30_19-53-32'
+2026-08-30 19:53:32 - Viewed backups list (6 backups found)
+2026-08-30 19:53:33 - System health checked (Disk: 42%, Mem: 53%)
+======================================================================

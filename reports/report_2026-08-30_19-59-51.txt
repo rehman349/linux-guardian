@@ -1,0 +1,49 @@
+======================================================================
+                     LINUX GUARDIAN SYSTEM REPORT
+======================================================================
+Generated Date:       2026-08-30 19:59:51
+Host Name:            abdul-rehman-VirtualBox
+
+----------------------------------------------------------------------
+1. SYSTEM INFORMATION
+----------------------------------------------------------------------
+Operating System:     Ubuntu 26.04 LTS
+Kernel Version:       7.0.0-30-generic
+System Uptime:        up 1 hour, 43 minutes
+
+----------------------------------------------------------------------
+2. RESOURCE USAGE
+----------------------------------------------------------------------
+Disk Usage (/):       Total: 30G | Used: 12G (42%) | Free: 17G
+Memory Usage:         Total: 3.3Gi | Used: 932Mi | Free: 1.1Gi | Available: 2.4Gi
+
+----------------------------------------------------------------------
+3. INTEGRITY & HEALTH SCORE
+----------------------------------------------------------------------
+Integrity Score:      100 / 100
+Health Status:        GOOD
+
+----------------------------------------------------------------------
+4. BACKUP CONFIGURATION & STATUS
+----------------------------------------------------------------------
+Automatic Backup:     ENABLED
+Protected Directory:  /home/abdul-rehman/linux-lab/linux_guardian/test_data
+Backup Location:      /home/abdul-rehman/linux-lab/linux_guardian/backups
+Backup Interval:      30 minute(s)
+Total Stored Backups: 6
+Last Backup Time:     2026-08-30 19:53:32
+
+----------------------------------------------------------------------
+5. RECENT ACTIVITY LOGS
+----------------------------------------------------------------------
+2026-08-30 19:53:32 - Automatic backup created for '/home/abdul-rehman/linux-lab/linux_guardian/test_data' in 'backup_auto_2026-08-30_19-53-32'
+2026-08-30 19:53:32 - Viewed backups list (6 backups found)
+2026-08-30 19:53:33 - System health checked (Disk: 42%, Mem: 53%)
+2026-08-30 19:53:35 - Generated system report 'report_2026-08-30_19-53-35.txt'
+2026-08-30 19:53:35 - Linux Guardian exited normally.
+2026-08-30 19:57:35 - System health checked (Disk: 42%, Mem: 27%)
+2026-08-30 19:58:00 - File analysis failed - Directory 'linux-lab' not found
+2026-08-30 19:58:23 - File risk scan on '/home/abdul-rehman/linux-lab/linux_guardian/test_data' (Low: 1, Medium: 3, High: 1)
+2026-08-30 19:58:59 - Automatic backup enabled (Interval: 30m, Target: /home/abdul-rehman/linux-lab/linux_guardian/test_data)
+2026-08-30 19:59:08 - Viewed backups list (6 backups found)
+======================================================================
